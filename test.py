@@ -4,6 +4,9 @@ while ip!="":
     x=len(ip)
     ip=ip.lstrip(c)
     y=len(ip)
-    print(x-y,c,sep="",end="")
+    print(x-y,c,sep=",",end="")
+print()
+print("Do you want to enter next")
+
 
 
